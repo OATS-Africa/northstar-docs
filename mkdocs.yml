@@ -1,0 +1,57 @@
+site_name: NorthStar Shopify Theme
+site_description: Documentation for the NorthStar Shopify Theme by OATS Africa
+site_author: OATS Africa
+use_directory_urls: true
+
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.sections
+    - navigation.top
+    - search.highlight
+    - search.share
+    - toc.follow
+  palette:
+    - scheme: default
+      primary: teal
+      accent: amber
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: slate
+      primary: teal
+      accent: amber
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+
+extra_javascript:
+  - assets/js/tally.js
+
+nav:
+  - Home: index.md
+  - Installation: installation.md
+  - Quick Start: quick-start.md
+  - Theme Settings: theme-settings.md
+  - Sections: sections.md
+  - Templates: templates.md
+  - Product Page: product-page.md
+  - Collection Page: collection-page.md
+  - Accessibility: accessibility.md
+  - Performance: performance.md
+  - FAQ: faq.md
+  - Changelog: changelog.md
+  - Support: support.md
