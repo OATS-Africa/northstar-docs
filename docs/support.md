@@ -9,4 +9,4 @@ Please include your Shopify store URL, the page where the issue appears, steps t
 
 If the form does not load, open it directly:
 
-https://tally.so/embed/obgr4O?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1
+[https://tally.so/r/obgr4O](https://tally.so/r/obgr4O)
